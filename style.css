@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #12121e;
+    color: #f1faee;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.header-bar {
+    background-color: rgba(73, 31, 152, 0.6); 
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo {
+    font-size: 5em;
+    color: #e61949;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.programacao-header {
+    font-size: 1.5em;
+    color: #ffb703;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+}
+
+#conteudo {
+    background-image: url("imagens/rua.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.caixa-chamada {
+    background: #12121e;
+    padding: 15px 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.chamada {
+    font-size: 1.6em;
+    margin: 0;
+}
+
+.line-up-container {
+    display: none;
+}
+
+#redes-sociais {
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: auto;
+}
+
+.texto-redes-sociais {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.redes .link {
+    color: #ffb703;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 1.1em;
+}
+
+.redes .link:hover {
+    text-decoration: underline;
+}
